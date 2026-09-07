@@ -32,20 +32,20 @@ bounded, structured result --> MCP client --> model
 
 ## Threats And Controls
 
-| Threat                                     | Primary controls                                                                                      |
-| ------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| Path traversal                             | Canonical configured roots, lexical containment, closest-existing-ancestor checks                     |
-| Symlink escape                             | Resolve existing ancestors and verify canonical containment before access                             |
-| Command injection                          | Fixed executables, argument arrays, `shell: false`, strict schemas                                    |
-| AppleScript injection                      | Fixed templates and encoded data; no arbitrary scripts                                                |
-| Unauthorized Shortcut                      | Explicit comma-separated allowlist, startup flag, per-call confirmation                               |
-| Unwanted package/productivity/model change | Capability-specific startup flag plus `confirm=true`                                                  |
-| Resource exhaustion                        | Timeouts, output limits, result limits, and cancellation                                              |
-| Protocol corruption                        | MCP protocol only on stdout; diagnostics only on stderr                                               |
-| Data exfiltration                          | Local stdio transport, no telemetry, no silent cloud fallback, narrow roots                           |
-| Prompt injection from local content        | Treat returned content as untrusted, include source metadata, avoid executing discovered instructions |
-| Secret leakage in errors                   | Structured errors without environment dumps, stack traces, or full sensitive content                  |
-| Supply-chain compromise                    | Lockfile installs, pinned dependencies, Dependabot, npm audit, CodeQL, reviewed model sources         |
+| Threat                                     | Primary controls                                                                                             |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| Path traversal                             | Canonical configured roots, lexical containment, closest-existing-ancestor checks                            |
+| Symlink escape                             | Resolve existing ancestors and verify canonical containment before access                                    |
+| Command injection                          | Fixed executables, argument arrays, `shell: false`, strict schemas                                           |
+| AppleScript injection                      | Fixed templates and encoded data; no arbitrary scripts                                                       |
+| Unauthorized Shortcut                      | Explicit comma-separated allowlist, startup flag, per-call confirmation                                      |
+| Unwanted package/productivity/model change | Capability-specific startup flag plus `confirm=true`                                                         |
+| Resource exhaustion                        | Timeouts, output limits, result limits, and cancellation                                                     |
+| Protocol corruption                        | MCP protocol only on stdout; diagnostics only on stderr                                                      |
+| Data exfiltration                          | Local stdio transport, no telemetry, no silent cloud fallback, narrow roots                                  |
+| Prompt injection from local content        | Treat returned content as untrusted, include source metadata, avoid executing discovered instructions        |
+| Secret leakage in errors                   | Structured errors without environment dumps, stack traces, or full sensitive content                         |
+| Supply-chain compromise                    | Lockfile installs, pinned dependencies, npm audit, CodeQL, manual dependency updates, reviewed model sources |
 
 ## Filesystem Boundary
 

@@ -74,4 +74,4 @@ Read [the full security model](docs/security-model.md) and [permission guide](do
 
 ## Repository Controls
 
-The project uses pull-request checks, CodeQL, dependency review, npm audit, Dependabot, and minimal GitHub Actions permissions. Maintainers should enable GitHub secret scanning, push protection, and private vulnerability reporting in repository settings.
+The project uses pull-request checks, CodeQL, dependency review, npm audit, and minimal GitHub Actions permissions. Checks run on changes to main, pull requests, or manual dispatch; scheduled scans and Dependabot version updates are disabled while the project is lightly maintained. Maintainers should review dependencies when resuming work and enable GitHub secret scanning, push protection, and private vulnerability reporting in repository settings.
